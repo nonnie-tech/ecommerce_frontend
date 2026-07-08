@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+
+  --color-gold: #c5a47e;
+  --color-gold-hover: #b3916b;
+  --color-gold-soft: rgba(197, 164, 126, 0.1);
+  --color-gold-border: rgba(197, 164, 126, 0.2);
+
+  --color-zinc-50: #050505;
+  --color-zinc-100: #1a1a1a;
+  --color-zinc-200: #2c2c2c;
+  --color-zinc-300: #4a4a4a;
+  --color-zinc-400: #888888;
+  --color-zinc-500: #a0a0a0;
+  --color-zinc-600: #c0c0c0;
+  --color-zinc-700: #e0e0e0;
+  --color-zinc-800: #1a1a1a;
+  --color-zinc-900: #111111;
+  --color-zinc-950: #050505;
+
+  --color-indigo-50: rgba(197, 164, 126, 0.05);
+  --color-indigo-100: rgba(197, 164, 126, 0.1);
+  --color-indigo-200: rgba(197, 164, 126, 0.2);
+  --color-indigo-300: rgba(197, 164, 126, 0.3);
+  --color-indigo-400: #c5a47e;
+  --color-indigo-500: #c5a47e;
+  --color-indigo-600: #c5a47e;
+  --color-indigo-700: #b3916b;
+  --color-indigo-800: #a1805b;
+  --color-indigo-900: #0a0a0a;
+  --color-indigo-950: #050505;
+
+  --color-amber-500: #c5a47e;
+  --color-amber-600: #b3916b;
+}
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-[#050505] text-white transition-colors duration-200;
+  }
+}
+
+/* Custom classes for Sophisticated Dark Theme */
+.gold-pill {
+  background: rgba(197, 164, 126, 0.1);
+  color: #c5a47e;
+  border: 1px solid rgba(197, 164, 126, 0.2);
+  border-radius: 9999px;
+  padding: 4px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.gold-btn {
+  background-color: #c5a47e;
+  color: #000000;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.gold-btn:hover {
+  background-color: #b3916b;
+}
+
+.outline-btn {
+  border: 1px solid #333333;
+  color: #ffffff;
+  background-color: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.outline-btn:hover {
+  border-color: #555555;
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.accent-serif {
+  color: #c5a47e;
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: italic;
+}
